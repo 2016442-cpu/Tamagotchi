@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Mascota Virtual</title>
+
+<link rel="stylesheet" href="tamagotchi.css">
+
+</head>
+
+<body>
+
+<h1>Mascota Virtual</h1>
+
+<div id="contenedor">
+
+    <!--mascota -->
+    <div id="zonaMascota"
+         ondrop="dropHandler(event)"
+         ondragover="dragoverHandler(event)">
+    </div>
+
+    <!-- PANEL -->
+    <div id="panel">
+
+        <label>Hambre:</label>
+        <label id="lblPorcentajeHambre">50%</label>
+
+        <br><br>
+
+        <label>Sueño:</label>
+        <label id="lblPorcentajeSueno">50%</label>
+
+        <br><br>
+
+        <label>Salud:</label>
+        <label id="lblPorcentajeSalud">50%</label>
+
+        <br><br>
+
+        <label>Felicidad:</label>
+        <label id="lblPorcentajeFelicidad">50%</label>
+
+        <br><br>
+
+        <label>Higiene:</label>
+        <label id="lblPorcentajeHigiene">50%</label>
+
+    </div>
+
+</div>
+
+<!-- objetos-->
+<div id="objetos">
+
+    <!-- comer -->
+    <img
+        id="comida"
+        class="objeto"
+        src="img/sandía.png"
+        draggable="true"
+        ondragstart="dragstartHandler(event)"
+    >
+
+<!-- dormir -->
+    <img
+        id="luna"
+        class="objeto"
+        src="img/luna.png"
+        draggable="true"
+        ondragstart="dragstartHandler(event)"
+    >
+
+    <!-- jugar -->
+    <img
+        id="jugar"
+        class="objeto"
+        src="img/bola.png"
+        draggable="true"
+        ondragstart="dragstartHandler(event)"
+    >
+
+    <!-- bañar -->
+    <img
+        id="banar"
+        class="objeto"
+        src="img/tina.png"
+        draggable="true"
+        ondragstart="dragstartHandler(event)"
+    >
+
+    <!-- curar -->
+    <img
+        id="curar"
+        class="objeto"
+        src="img/curar.png"
+        draggable="true"
+        ondragstart="dragstartHandler(event)"
+    >
+
+    <!-- comportamiento especial -->
+    <img
+        id="especial"
+        class="objeto"
+        src="img/comportamiento.png"
+        draggable="true"
+        ondragstart="dragstartHandler(event)"
+    >
+
+</div>
+
+<script src="tamagotchi.js"></script>
+
+</body>
+</html>
